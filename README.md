@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sameh Mohammed
 
-<!--
-**same7293/same7293** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate from Cairo, Egypt, looking for an internship in backend development.
 
-Here are some ideas to get you started:
+## What I work with
+- C# and ASP.NET Core
+- SQL Server and Entity Framework Core
+- React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+- Back End (.NET) intern at Instant, April to May 2026
+- Freelance web projects
+
+## Project
+- [medicare-backend](https://github.com/same7293/medicare-backend): REST API for a medical appointments app (ASP.NET Core 8, SQL Server, EF Core, JWT auth)
+
+## Contact
+same7mohamed000@gmail.com
