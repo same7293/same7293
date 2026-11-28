@@ -7,10 +7,6 @@ Computer Science graduate from Cairo, Egypt, looking for an internship in backen
 - SQL Server and Entity Framework Core
 - React
 
-## Experience
-- Back End (.NET) intern at Instant, April to May 2026
-- Freelance web projects
-
 ## Project
 - [medicare-backend](https://github.com/same7293/medicare-backend): REST API for a medical appointments app (ASP.NET Core 8, SQL Server, EF Core, JWT auth)
 
